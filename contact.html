@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Mazen Badr</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">Mazen.</a>
+        <div class="header-right">
+            <i class='bx bx-moon' id="darkMode-icon"></i>
+            <div class="lang-btn" id="lang-btn">AR</div>
+            <i class='bx bx-menu' id="menu-icon"></i>
+        </div>
+        <nav class="navbar">
+            <a href="index.html" data-lang="home">Home</a>
+            <a href="about.html" data-lang="about">About</a>
+            <a href="skills.html" data-lang="skills">Skills</a>
+            <a href="Projects.html" data-lang="projects">Projects</a>
+            <a href="UI.html" data-lang="uiux">UI/UX</a>
+            <a href="certificates.html" data-lang="certificates">Certificates</a>
+            <a href="contact.html" class="active" data-lang="contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <h2 class="heading" data-lang="contactHeading">Contact <span>Me</span></h2>
+        
+        <p class="contact-desc" data-lang="contactDesc">Let's work together! Feel free to reach out via any of these platforms.</p>
+
+        <div class="contact-container">
+            
+            <!-- WhatsApp -->
+            <a href="https://wa.me/201065740316" target="_blank" class="contact-card">
+                <div class="icon-box whatsapp">
+                    <i class='bx bxl-whatsapp'></i>
+                </div>
+                <!-- ضفنا data-lang هنا -->
+                <h3 data-lang="whatsappTitle">WhatsApp</h3>
+                <p>+20 106 574 0316</p>
+                <span class="link-text" data-lang="chatNow">Chat Now <i class='bx bx-right-arrow-alt'></i></span>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:mazeenbadrr@gmail.com" class="contact-card">
+                <div class="icon-box email">
+                    <i class='bx bxs-envelope'></i>
+                </div>
+                <!-- ضفنا data-lang هنا -->
+                <h3 data-lang="emailTitle">Email</h3>
+                <p>mazeenbadrr@gmail.com</p>
+                <span class="link-text" data-lang="sendEmail">Send Email <i class='bx bx-right-arrow-alt'></i></span>
+            </a>
+
+            <!-- Phone Call -->
+            <a href="tel:+201065740316" class="contact-card">
+                <div class="icon-box phone">
+                    <i class='bx bxs-phone-call'></i>
+                </div>
+                <!-- ضفنا data-lang هنا -->
+                <h3 data-lang="callTitle">Call Me</h3>
+                <p>+20 106 574 0316</p>
+                <span class="link-text" data-lang="callNow">Call Now <i class='bx bx-right-arrow-alt'></i></span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/mazen-badr-a815232a0/" target="_blank" class="contact-card">
+                <div class="icon-box linkedin">
+                    <i class='bx bxl-linkedin'></i>
+                </div>
+                <!-- ضفنا data-lang هنا -->
+                <h3 data-lang="linkedinTitle">LinkedIn</h3>
+                <p>Mazen Badr</p>
+                <span class="link-text" data-lang="connect">Connect <i class='bx bx-right-arrow-alt'></i></span>
+            </a>
+
+        </div>
+    </section>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

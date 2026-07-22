@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates | Mazen Badr</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">Mazen.</a>
+        <div class="header-right">
+            <i class='bx bx-moon' id="darkMode-icon"></i>
+            <div class="lang-btn" id="lang-btn">AR</div>
+            <i class='bx bx-menu' id="menu-icon"></i>
+        </div>
+        <nav class="navbar">
+            <a href="index.html" data-lang="home">Home</a>
+            <a href="about.html" data-lang="about">About</a>
+            <a href="skills.html" data-lang="skills">Skills</a>
+            <a href="Projects.html" data-lang="projects">Projects</a>
+            <a href="UI.html" data-lang="uiux">UI/UX</a>
+            <a href="certificates.html" class="active" data-lang="certificates">Certificates</a>
+            <a href="contact.html" data-lang="contact">Contact</a>
+        </nav>
+    </header>
+
+ 
+    <section class="experience" id="experience">
+        <h2 class="heading" data-lang="expHeading">My <span>Experience</span></h2>
+
+        <div class="timeline-items">
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2020 - Present</div>
+                <div class="timeline-content">
+                    <h3 data-lang="designExpTitle">Graphic & UI/UX Designer</h3>
+                    <p data-lang="designExpDesc">4 years of experience in creating user-centered designs, visual identities, and interactive prototypes using tools like Figma and Adobe Creative Suite.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2021 - Present</div>
+                <div class="timeline-content">
+                    <h3 data-lang="devExpTitle">Full-Stack Developer</h3>
+                    <p data-lang="devExpDesc">3 years of hands-on experience building dynamic web applications using HTML, CSS, JavaScript, PHP, and MySQL.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2024</div>
+                <div class="timeline-content">
+                    <h3 data-lang="trainingTitle">Real Estate Development Training</h3>
+                    <p data-lang="trainingDesc">Internship at Egyptian Real Estate Development Company, gaining practical insights into corporate workflows and system management.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section class="certificates" id="certificates">
+        <h2 class="heading" data-lang="certHeading">My <span>Certificates</span></h2>
+
+        <div class="cert-container">
+          
+            <div class="cert-box"><img src="assets/images/ai.png" alt="Certificate 1"></div>
+            <div class="cert-box"><img src="assets/images/mm.jpg" alt="Certificate 2"></div>
+            <div class="cert-box"><img src="assets/images/back.png" alt="Certificate 3"></div>
+            <div class="cert-box"><img src="assets/images/comp.jpeg" alt="Certificate 4"></div>
+            <div class="cert-box"><img src="assets/images/css.png" alt="Certificate 5"></div>
+            <div class="cert-box"><img src="assets/images/Design.png" alt="Certificate 6"></div>
+            <div class="cert-box"><img src="assets/images/english1.png" alt="Certificate 7"></div>
+            <div class="cert-box"><img src="assets/images/english2.png" alt="Certificate 8"></div>
+            <div class="cert-box"><img src="assets/images/english3.png" alt="Certificate 9"></div>
+            <div class="cert-box"><img src="assets/images/html.png" alt="Certificate 10"></div>
+            <div class="cert-box"><img src="assets/images/iginted.jpeg" alt="Certificate 11"></div>
+            <div class="cert-box"><img src="assets/images/java.jpeg" alt="Certificate 12"></div>
+        </div>
+    </section>
+
+   
+    <div class="lightbox" id="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-img" id="lightbox-img">
+    </div>
+
+    <script src="assets/js/script.js"></script>
+    
+   
+    <script>
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const closeBtn = document.querySelector('.close-lightbox');
+        const images = document.querySelectorAll('.cert-box img');
+
+        images.forEach(img => {
+            img.addEventListener('click', () => {
+                lightbox.style.display = 'flex';
+                lightboxImg.src = img.src;
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            lightbox.style.display = 'none';
+        });
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target !== lightboxImg) {
+                lightbox.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

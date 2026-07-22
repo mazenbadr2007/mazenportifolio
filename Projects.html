@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Projects | Mazen Badr</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">Mazen.</a>
+
+        <div class="header-right">
+            <i class='bx bx-moon' id="darkMode-icon"></i>
+            <div class="lang-btn" id="lang-btn">AR</div>
+            <i class='bx bx-menu' id="menu-icon"></i>
+        </div>
+        <nav class="navbar">
+            <a href="index.html" data-lang="home">Home</a>
+            <a href="about.html" data-lang="about">About</a>
+            <a href="skills.html" data-lang="skills">Skills</a>
+            <a href="Projects.html" class="active" data-lang="projects">Projects</a>
+            <a href="UI.html" data-lang="uiux">UI/UX</a>
+            <a href="certificates.html" data-lang="certificates">Certificates</a>
+            <a href="contact.html" data-lang="contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="portfolio" id="projects">
+        <h2 class="heading" data-lang="projectsHeading">Latest <span>Projects</span></h2>
+
+        <div class="portfolio-container">
+            
+            <!-- Project 1: CRM -->
+            <div class="portfolio-box">
+                <video src="assets/videos/crm.m4v" autoplay muted loop playsinline></video>
+                <div class="portfolio-content">
+                    <h4 data-lang="crmTitle">CRM System</h4>
+                    <p class="tech" data-lang="crmTech">Full-Stack (PHP, MySQL)</p>
+                    <p data-lang="crmDesc">A complete system to manage clients, roles, and login authentication efficiently.</p>
+                    <div class="portfolio-btn">
+                        <a href="https://github.com/mazenbadr2007/special-spork" target="_blank" class="btn"><i class='bx bxl-github'></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Resort -->
+            <div class="portfolio-box">
+                <video src="assets/videos/Hole In One-1-1.m4v" autoplay muted loop playsinline></video>
+                <div class="portfolio-content">
+                    <h4 data-lang="resortTitle">Hole In One Resort</h4>
+                    <p class="tech" data-lang="resortTech">Front-End (HTML, CSS, JS)</p>
+                    <p data-lang="resortDesc">Responsive modern website for a luxury golf resort with booking features.</p>
+                    <div class="portfolio-btn">
+                        <a href="https://github.com/mazenbadr2007/hole-in-one-" target="_blank" class="btn"><i class='bx bxl-github'></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Fast Food -->
+            <div class="portfolio-box">
+                <video src="assets/videos/Food-1.m4v" autoplay muted loop playsinline></video>
+                <div class="portfolio-content">
+                    <h4 data-lang="foodTitle">Fast Food Website</h4>
+                    <p class="tech" data-lang="foodTech">Front-End / UI Design</p>
+                    <p data-lang="foodDesc">An appetizing interactive website for a fast-food restaurant chain.</p>
+                    <div class="portfolio-btn">
+                        <a href="https://github.com/mazenbadr2007/fast-food.git" target="_blank" class="btn"><i class='bx bxl-github'></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Travel -->
+            <div class="portfolio-box">
+                <video src="assets/videos/Travel&Tour-1.m4v" autoplay muted loop playsinline></video>
+                <div class="portfolio-content">
+                    <h4 data-lang="travelTitle">Travel & Tour</h4>
+                    <p class="tech" data-lang="travelTech">Front-End (Responsive)</p>
+                    <p data-lang="travelDesc">A tourism agency website featuring destination galleries and booking forms.</p>
+                    <div class="portfolio-btn">
+                        <a href="https://github.com/mazenbadr2007/travel-tour" target="_blank" class="btn"><i class='bx bxl-github'></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: Flow Wave -->
+            <div class="portfolio-box">
+                <video src="assets/videos/Flowwave-1-1-1.m4v" autoplay muted loop playsinline></video>
+                <div class="portfolio-content">
+                    <h4 data-lang="flowWaveTitle">Flow Wave</h4>
+                    <p class="tech" data-lang="flowWaveTech">Full-Stack (Water Management)</p>
+                    <p data-lang="flowWaveDesc">A smart system for water conservation and pollution prevention, helping monitor and reduce water waste efficiently.</p>
+                    <div class="portfolio-btn">
+                        <a href="#" target="_blank" class="btn"><i class='bx bxl-github'></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6: Finance Flow -->
+            <div class="portfolio-box">
+                <video src="assets/videos/Financeflow Presentation-1-1-1.m4v" autoplay muted loop playsinline></video>
+                <div class="portfolio-content">
+                    <h4 data-lang="financeFlowTitle">Finance Flow</h4>
+                    <p class="tech" data-lang="financeFlowTech">Full-Stack (Finance Management)</p>
+                    <p data-lang="financeFlowDesc">A comprehensive financial management platform for businesses and activities, tracking income, expenses, and financial reports.</p>
+                    <div class="portfolio-btn">
+                        <a href="#" target="_blank" class="btn"><i class='bx bxl-github'></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
