@@ -136,6 +136,7 @@ const translations = {
         frontend: "Front-End",
         backend: "Back-End",
         tools: "Tools",
+        skillAI: "Artificial Intelligence (AI)",
 
         // Projects & UI/UX
         projectsHeading: "Latest <span>Projects</span>",
@@ -167,6 +168,11 @@ const translations = {
         golfUiTitle: "Hole In One Resort",
         uxResearch: "UX Research / UI Design",
         golfUiDesc: "A luxurious user experience for a high-end golf resort, focusing on amenities, membership, and easy booking.",
+        // New UI/UX card (card 4) - edit these English texts
+        uiDesign4Title: "New UI/UX Design",
+        uiDesign4Tech: "Figma / UI/UX",
+        uiDesign4Desc: "Short description of this UI/UX design goes here. Replace this text with a one or two sentence summary.",
+        viewDesign: "View Design",
 
         // Certificates & Experience
         expHeading: "My <span>Experience</span>",
@@ -225,6 +231,7 @@ const translations = {
         frontend: "الواجهة الأمامية",
         backend: "الواجهة الخلفية",
         tools: "الأدوات",
+        skillAI: "الذكاء الاصطناعي (AI)",
 
         // Projects & UI/UX
         projectsHeading: "أحدث <span>المشاريع</span>",
@@ -256,6 +263,11 @@ const translations = {
         golfUiTitle: "منتجع هول إن وان",
         uxResearch: "أبحاث UX / تصميم UI",
         golfUiDesc: "تجربة مستخدم فاخرة لمنتجع جولف راقٍ، تركز على عرض المرافق، العضويات، وسهولة الحجز.",
+        // New UI/UX card (card 4) - edit these Arabic texts
+        uiDesign4Title: "تصميم UI/UX جديد",
+        uiDesign4Tech: "فيجما / UI/UX",
+        uiDesign4Desc: "وصف مختصر لهذا التصميم يكتب هنا. استبدل هذا النص بملخص من جملة أو جملتين.",
+        viewDesign: "عرض التصميم",
 
         // Certificates & Experience
         expHeading: "خبـر<span>اتي</span>",
